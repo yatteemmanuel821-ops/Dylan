@@ -17,3 +17,8 @@
 - [x] Utiliser une URL sécurisée compatible pour la transcription vocale et informer clairement en cas d’indisponibilité.
 - [x] Lancer une compilation de production avant le checkpoint de livraison.
 - [x] Ajouter un test serveur vérifiant la requête effective de lecture des messages entrants.
+- [x] Ajouter la configuration vercel.json adaptée à l’application Node.js.
+- [ ] Créer le dépôt GitHub public manouche-chat et exporter l’intégralité du code.
+- [ ] Vérifier le dépôt GitHub et transmettre son lien direct.
+- [ ] Pousser l’intégralité du projet vers la branche manouche-chat de yatteemmanuel821-ops/Dylan.
+- [ ] Vérifier la branche manouche-chat et communiquer son lien GitHub direct.
