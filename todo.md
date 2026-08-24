@@ -19,6 +19,13 @@
 - [x] Ajouter un test serveur vérifiant la requête effective de lecture des messages entrants.
 - [x] Ajouter la configuration vercel.json adaptée à l’application Node.js.
 - [ ] Créer le dépôt GitHub public manouche-chat et exporter l’intégralité du code.
-- [ ] Vérifier le dépôt GitHub et transmettre son lien direct.
-- [ ] Pousser l’intégralité du projet vers la branche manouche-chat de yatteemmanuel821-ops/Dylan.
-- [ ] Vérifier la branche manouche-chat et communiquer son lien GitHub direct.
+- [x] Vérifier le dépôt GitHub et transmettre son lien direct.
+- [x] Pousser l’intégralité du projet vers la branche manouche-chat de yatteemmanuel821-ops/Dylan.
+- [x] Vérifier la branche manouche-chat et communiquer son lien GitHub direct.
+- [x] Diagnostiquer l’erreur de réponse API rencontrée sur le déploiement Vercel.
+- [x] Documenter les variables d’environnement réellement nécessaires pour la base de données et les médias sur Vercel.
+- [x] Ajouter une note de déploiement expliquant la réécriture Vercel et l’absence d’intégration Supabase actuelle.
+- [x] Créer une fonction serverless Vercel pour les routes tRPC de l’application.
+- [x] Mettre à jour vercel.json pour distinguer les routes API du routage SPA.
+- [x] Tester la réponse JSON de /api/trpc/profile.register et la compilation de production.
+- [x] Vérifier explicitement POST /api/trpc/profile.register à travers le handler Vercel.
